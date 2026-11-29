@@ -4,6 +4,10 @@
 
 Application web de gestion de tâches, construite pour mettre en pratique un cycle DevOps complet : code versionné, tests automatisés, conteneurisation et intégration continue.
 
+## Aperçu
+
+![Aperçu de l'application](docs/screenshot.png)
+
 ## Fonctionnalités
 
 - Ajouter, terminer et supprimer des tâches

@@ -6,7 +6,8 @@ Application web de gestion de tâches, construite pour mettre en pratique un cyc
 
 ## Aperçu
 
-![Aperçu de l'application](docs/screenshot.png)
+<img width="1433" height="799" alt="screenshot" src="https://github.com/user-attachments/assets/8708a112-751b-4e6d-8b7e-de336bed59cd" />
+
 
 ## Fonctionnalités
 
